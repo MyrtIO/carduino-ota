@@ -1,0 +1,10 @@
+{
+    "name": "CArduinoOTA",
+    "version": "1.0.0",
+    "description": "C wrapper for ArduinoOTA",
+    "dependencies": {
+        "mishamyrt/CWiFiManager": "1.0.0"
+    },
+    "frameworks": "Arduino",
+    "platforms": "*"
+}
